@@ -1,0 +1,43 @@
+/* ATELIER · Contemporary Digital Gallery Tokens
+ * Default: Deep Obsidian Gallery (museum dark chamber)
+ * Alternate: Warm Alabaster Gallery (daylight white wall)
+ */
+
+:root,
+[data-gallery-theme='dark'] {
+  --g-bg: #08080a;
+  --g-band-alt: #0f1013;
+  --g-stage-bg: #0c0d10;
+
+  --g-ink: #f2f1ed;
+  --g-ink-soft: rgba(242, 241, 237, 0.62);
+  --g-ink-whisper: rgba(242, 241, 237, 0.36);
+
+  --g-hairline: rgba(255, 255, 255, 0.08);
+  --g-hairline-strong: rgba(255, 255, 255, 0.16);
+
+  /* Single restrained warm optical accent */
+  --g-accent: #d99b52;
+  --g-pill-bg: #f2f1ed;
+  --g-pill-ink: #08080a;
+
+  --font-display: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ease-gallery: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-gallery-theme='light'] {
+  --g-bg: #faf9f6;
+  --g-band-alt: #f2f1ec;
+  --g-stage-bg: #ecebe5;
+
+  --g-ink: #141413;
+  --g-ink-soft: rgba(20, 20, 19, 0.6);
+  --g-ink-whisper: rgba(20, 20, 19, 0.38);
+
+  --g-hairline: rgba(20, 20, 19, 0.09);
+  --g-hairline-strong: rgba(20, 20, 19, 0.18);
+
+  --g-accent: #b86c25;
+  --g-pill-bg: #141413;
+  --g-pill-ink: #faf9f6;
+}

@@ -1,0 +1,245 @@
+/* Hall 01 · Light, Shadow & Materiality */
+
+.lm-opening {
+  margin-bottom: 52px;
+}
+
+.lm-section-head {
+  margin-bottom: 44px;
+}
+
+.lm-section-title {
+  margin: 0;
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--g-ink);
+}
+
+/* Quiet Tab Strip & Right Micro-Hint */
+.lm-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.lm-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.lm-tab {
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--g-ink-soft);
+  transition: color 0.2s ease, background-color 0.22s var(--ease-gallery);
+}
+
+.lm-tab:hover {
+  color: var(--g-ink);
+}
+
+.lm-tab[data-active='true'] {
+  background: var(--g-pill-bg);
+  color: var(--g-pill-ink);
+  font-weight: 500;
+}
+
+.lm-tab[data-anti='true']:not([data-active='true']) {
+  color: var(--g-ink-whisper);
+}
+
+.lm-hint {
+  font-size: 12.5px;
+  color: var(--g-ink-whisper);
+  user-select: none;
+}
+
+/* Frameless Full-Width Living Optical Stage */
+.lm-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(380px, 56vh, 560px);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--g-stage-bg);
+  box-shadow: inset 0 0 0 1px var(--g-hairline);
+}
+
+.lm-stage-cinema {
+  height: clamp(360px, 52vh, 510px);
+}
+
+.lm-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+
+.lm-canvas[data-dragging='true'] {
+  cursor: grabbing;
+}
+
+.lm-fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: var(--g-ink-soft);
+  font-size: 14px;
+}
+
+/* Unboxed Museum Wall Caption */
+.lm-caption-grid {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--g-hairline);
+  display: grid;
+  grid-template-columns: 1.45fr 0.9fr 0.85fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.lm-caption-kicker {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--g-accent);
+  margin-bottom: 10px;
+}
+
+.lm-caption-text {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--g-ink);
+}
+
+.lm-caption-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lm-metric-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 13px;
+}
+
+.lm-metric-k {
+  font-size: 12px;
+  color: var(--g-ink-whisper);
+  flex-shrink: 0;
+}
+
+.lm-metric-v {
+  color: var(--g-ink-soft);
+  text-align: right;
+}
+
+.lm-caption-refs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lm-caption-ref-text {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--g-ink-soft);
+}
+
+/* Installation II Caption */
+.lm-mood-caption {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--g-hairline);
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 28px;
+  align-items: baseline;
+}
+
+.lm-mood-ratio {
+  font-size: 13px;
+  color: var(--g-accent);
+  letter-spacing: 0.02em;
+}
+
+.lm-mood-text {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--g-ink-soft);
+  max-width: 660px;
+}
+
+/* Closing Unboxed 3-Column Takeaways */
+.lm-closing {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 44px;
+}
+
+.lm-closing-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.lm-closing-num {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--g-accent);
+  margin-bottom: 14px;
+}
+
+.lm-closing-item h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.45;
+  color: var(--g-ink);
+}
+
+.lm-closing-item p {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--g-ink-soft);
+}
+
+.lm-closing-item em {
+  font-style: normal;
+  color: var(--g-ink);
+}
+
+@media (max-width: 900px) {
+  .lm-caption-grid,
+  .lm-mood-caption,
+  .lm-closing {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .lm-hint {
+    display: none;
+  }
+}
