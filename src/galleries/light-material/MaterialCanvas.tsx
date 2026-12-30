@@ -421,6 +421,7 @@ export function MaterialCanvas({ material, theme }: MaterialCanvasProps) {
     const gl = canvas.getContext('webgl', {
       antialias: true,
       alpha: false,
+      preserveDrawingBuffer: true,
       powerPreference: 'high-performance',
     });
 
